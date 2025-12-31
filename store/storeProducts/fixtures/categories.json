@@ -1,0 +1,42 @@
+[
+{
+  "model": "storeProducts.productcategory",
+  "pk": 1,
+  "fields": {
+    "name": "Women's clothes",
+    "description": ""
+  }
+},
+{
+  "model": "storeProducts.productcategory",
+  "pk": 2,
+  "fields": {
+    "name": "Women's shoes",
+    "description": ""
+  }
+},
+{
+  "model": "storeProducts.productcategory",
+  "pk": 3,
+  "fields": {
+    "name": "Accessories",
+    "description": ""
+  }
+},
+{
+  "model": "storeProducts.productcategory",
+  "pk": 4,
+  "fields": {
+    "name": "Men's clothes",
+    "description": ""
+  }
+},
+{
+  "model": "storeProducts.productcategory",
+  "pk": 5,
+  "fields": {
+    "name": "Men's shoes",
+    "description": ""
+  }
+}
+]

@@ -1,0 +1,242 @@
+[
+{
+  "model": "storeProducts.product",
+  "pk": 1,
+  "fields": {
+    "name": "Рубашка",
+    "description": "",
+    "price": "34000.00",
+    "quantity": 4,
+    "image": "https://i.pinimg.com/1200x/a2/c4/e6/a2c4e6dfdc893d79ac51d3c965b83443.jpg",
+    "category": 1
+  }
+},
+{
+  "model": "storeProducts.product",
+  "pk": 2,
+  "fields": {
+    "name": "Красная рубашка",
+    "description": "",
+    "price": "23000.00",
+    "quantity": 4,
+    "image": "https://i.pinimg.com/736x/77/e7/db/77e7db1cfaa122f30cdd3542264cd8af.jpg",
+    "category": 1
+  }
+},
+{
+  "model": "storeProducts.product",
+  "pk": 3,
+  "fields": {
+    "name": "Китайская кофта",
+    "description": "",
+    "price": "45000.00",
+    "quantity": 3,
+    "image": "https://i.pinimg.com/736x/dc/ac/21/dcac213a60a5ae3e5d0335ba208f5f27.jpg",
+    "category": 1
+  }
+},
+{
+  "model": "storeProducts.product",
+  "pk": 4,
+  "fields": {
+    "name": "Топ",
+    "description": "",
+    "price": "34000.00",
+    "quantity": 3,
+    "image": "https://i.pinimg.com/736x/53/4a/fc/534afcbf1025ae9f35c71f67c4f6e9aa.jpg",
+    "category": 1
+  }
+},
+{
+  "model": "storeProducts.product",
+  "pk": 5,
+  "fields": {
+    "name": "Коричневый ботинки",
+    "description": "",
+    "price": "43000.00",
+    "quantity": 3,
+    "image": "https://i.pinimg.com/736x/7f/96/50/7f9650b43f0e0817e3ecbc1c6a0e7448.jpg",
+    "category": 2
+  }
+},
+{
+  "model": "storeProducts.product",
+  "pk": 6,
+  "fields": {
+    "name": "Ботинки",
+    "description": "",
+    "price": "23000.00",
+    "quantity": 2,
+    "image": "https://i.pinimg.com/1200x/8f/8b/79/8f8b79457da36830a7eb265854f58783.jpg",
+    "category": 2
+  }
+},
+{
+  "model": "storeProducts.product",
+  "pk": 7,
+  "fields": {
+    "name": "Ботнки",
+    "description": "",
+    "price": "12000.00",
+    "quantity": 2,
+    "image": "https://i.pinimg.com/736x/d6/62/7f/d6627f27f353be985b28dfb3e290a18b.jpg",
+    "category": 2
+  }
+},
+{
+  "model": "storeProducts.product",
+  "pk": 8,
+  "fields": {
+    "name": "Ботинки розовые",
+    "description": "",
+    "price": "23000.00",
+    "quantity": 2,
+    "image": "https://i.pinimg.com/736x/31/b5/8a/31b58ac4fed3d5ddc34f9d125f611187.jpg",
+    "category": 2
+  }
+},
+{
+  "model": "storeProducts.product",
+  "pk": 9,
+  "fields": {
+    "name": "Браслет синий",
+    "description": "",
+    "price": "34000.00",
+    "quantity": 2,
+    "image": "https://i.pinimg.com/1200x/5f/ce/f5/5fcef58bde1a59084ff03cebe6c406ff.jpg",
+    "category": 3
+  }
+},
+{
+  "model": "storeProducts.product",
+  "pk": 10,
+  "fields": {
+    "name": "Серьги",
+    "description": "",
+    "price": "34000.00",
+    "quantity": 2,
+    "image": "https://i.pinimg.com/736x/89/d4/7e/89d47e3edd49e97d09883ade4f5aacfa.jpg",
+    "category": 3
+  }
+},
+{
+  "model": "storeProducts.product",
+  "pk": 11,
+  "fields": {
+    "name": "Сережки",
+    "description": "",
+    "price": "9999.00",
+    "quantity": 3,
+    "image": "https://i.pinimg.com/736x/30/3a/88/303a8854671bb9a9734cdeecf1a72866.jpg",
+    "category": 3
+  }
+},
+{
+  "model": "storeProducts.product",
+  "pk": 12,
+  "fields": {
+    "name": "Браслет",
+    "description": "",
+    "price": "12222.00",
+    "quantity": 3,
+    "image": "https://i.pinimg.com/736x/8f/54/ed/8f54eddf5522cb29dfb3d0f680afd3fe.jpg",
+    "category": 3
+  }
+},
+{
+  "model": "storeProducts.product",
+  "pk": 13,
+  "fields": {
+    "name": "Худи",
+    "description": "",
+    "price": "34000.00",
+    "quantity": 2,
+    "image": "https://i.pinimg.com/1200x/1a/46/6b/1a466b667977b82bb07a7ecfab4aede2.jpg",
+    "category": 4
+  }
+},
+{
+  "model": "storeProducts.product",
+  "pk": 14,
+  "fields": {
+    "name": "Свитер",
+    "description": "",
+    "price": "44444.00",
+    "quantity": 2,
+    "image": "https://i.pinimg.com/1200x/9c/82/46/9c8246d773b3ccb74f7c31d154400ed2.jpg",
+    "category": 4
+  }
+},
+{
+  "model": "storeProducts.product",
+  "pk": 15,
+  "fields": {
+    "name": "Кофта",
+    "description": "",
+    "price": "32222.00",
+    "quantity": 3,
+    "image": "https://i.pinimg.com/1200x/e0/25/14/e025149c06f753826bd1e414e88292de.jpg",
+    "category": 4
+  }
+},
+{
+  "model": "storeProducts.product",
+  "pk": 16,
+  "fields": {
+    "name": "Полузамок",
+    "description": "",
+    "price": "344444.00",
+    "quantity": 3,
+    "image": "https://i.pinimg.com/736x/4f/78/9c/4f789cc12b3b27a7cf87efc1ce8bb5c6.jpg",
+    "category": 4
+  }
+},
+{
+  "model": "storeProducts.product",
+  "pk": 17,
+  "fields": {
+    "name": "Ботинки черные",
+    "description": "",
+    "price": "55555.00",
+    "quantity": 4,
+    "image": "https://i.pinimg.com/1200x/a0/00/62/a00062d289a5b2b606cc9b77ec111cad.jpg",
+    "category": 5
+  }
+},
+{
+  "model": "storeProducts.product",
+  "pk": 18,
+  "fields": {
+    "name": "кроссовки",
+    "description": "",
+    "price": "23000.00",
+    "quantity": 4,
+    "image": "https://i.pinimg.com/1200x/d5/07/61/d50761a1eab8f1b26666d431441b52c1.jpg",
+    "category": 5
+  }
+},
+{
+  "model": "storeProducts.product",
+  "pk": 19,
+  "fields": {
+    "name": "Адидас кроссовки",
+    "description": "",
+    "price": "7600.00",
+    "quantity": 1,
+    "image": "https://i.pinimg.com/1200x/3c/e8/81/3ce881a24274cc0e79a6ddc40485800c.jpg",
+    "category": 5
+  }
+},
+{
+  "model": "storeProducts.product",
+  "pk": 20,
+  "fields": {
+    "name": "Кожаные ботинки",
+    "description": "",
+    "price": "45000.00",
+    "quantity": 4,
+    "image": "https://i.pinimg.com/1200x/3d/d3/95/3dd395857a886f2a395e970168f2fa99.jpg",
+    "category": 5
+  }
+}
+]
